@@ -21,7 +21,7 @@ This project was completed as part of a university capstone project.
 - Fixed-effect selection through backward elimination.
 - Comparison of temporal models including linear, RW1, RW2 and AR1.
 - Comparison of spatial models including IID, Besag, Besag Proper, BYM and Leroux.
-- Model selection using the Deviance Information Criterion and WAIC and Conditional Predictive Ordinates (CPO).
+- Model selection using the Deviance Information Criterion, WAIC and Conditional Predictive Ordinates (CPO).
 - Evaluation of agreement between observed and fitted property prices.
 - Spatial and temporal visualisation of predicted property prices.
 
@@ -33,7 +33,7 @@ This project was completed as part of a university capstone project.
 - Predicted property prices generally increased throughout 2016 and 2017 before declining during 2018.
 
 ## Dataset
-The project uses a Melbourne residential property dataset containing 63, 023 property records covering January 2016 to October 2018.
+The project uses a Melbourne residential property dataset containing 63,023 property records covering January 2016 to October 2018.
 The original dataset is not included in this repository.
 
 ## Repository Contents
